@@ -1,0 +1,54 @@
+scrip de css
+index
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Page Title</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link> rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+    <h1>Hola mis buenos amigos</h1>
+    <p>
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Enim repudiandae iste dolores quisquam nisi error
+        voluptate, quia et. Veniam temporibus, sit laudantium quas cumque deserunt perferendis repellendus? Officia, vel
+        harum.
+    </p>
+    <br>
+    <h2>Subtitulo que acompaña a un párrafo</h2>
+    <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed enim placeat nihil delectus sapiente odio
+        dignissimos quam quas laboriosam. Illum reiciendis sit maiores, eum eius officiis. Molestias saepe sint
+        accusamus.
+    </p>
+    <h1>Este es otro titulo</h1>
+</body>
+
+</html>
+
+
+
+CSS
+
+    * {
+        font-family: Arial;
+    }
+
+    h1 {
+        color: red;
+        margin: 10px;
+        text-decoration: underline;
+    }
+
+    p {
+        text-align: center;
+        color: blue;
+    }
+
+    h2 {
+        text-align: center;
+    }
